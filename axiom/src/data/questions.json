@@ -1,0 +1,1749 @@
+{
+  "course": {
+    "code": "25MAT204",
+    "title": "DISCRETE MATHEMATICAL STRUCTURES",
+    "semester": "III",
+    "branches": "CSE/ISE/CCE/AIM/AI&DS/R&AI/CYB/CBS"
+  },
+  "units": [
+    {
+      "unit": 1,
+      "title": "Mathematical Logic",
+      "count": 20
+    },
+    {
+      "unit": 2,
+      "title": "Relations",
+      "count": 20
+    },
+    {
+      "unit": 3,
+      "title": "Groups and Coding Theory",
+      "count": 20
+    },
+    {
+      "unit": 4,
+      "title": "Combinatorics",
+      "count": 20
+    },
+    {
+      "unit": 5,
+      "title": "Generating Functions and Recurrence Relations",
+      "count": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": "u1-q01",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 1,
+      "prompt": "The compound proposition $p \\land q$ is true when",
+      "options": [
+        "Both $p$ and $q$ are true",
+        "Exactly one is true",
+        "Both $p$ and $q$ are false",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "formula": "$p \\land q = T \\iff p = T \\text{ and } q = T$",
+      "concept": "Conjunction ($\\land$)",
+      "explanation": "A conjunction $p \\land q$ evaluates to true ($T$) if and only if both component propositions $p$ and $q$ are simultaneously true. In all other three truth-table rows, $p \\land q$ is false."
+    },
+    {
+      "id": "u1-q02",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 2,
+      "prompt": "The compound proposition $p \\lor q$ is false when",
+      "options": [
+        "Both $p$ and $q$ are true",
+        "Exactly one is false",
+        "Both $p$ and $q$ are false",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "formula": "$p \\lor q = F \\iff p = F \\text{ and } q = F$",
+      "concept": "Disjunction ($\\lor$)",
+      "explanation": "A disjunction $p \\lor q$ is true whenever at least one of $p$ or $q$ is true. Therefore, it is false ($F$) only when both $p$ and $q$ are false."
+    },
+    {
+      "id": "u1-q03",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 3,
+      "prompt": "The implication $p \\to q$ is false when",
+      "options": [
+        "$p$ is true and $q$ is true",
+        "$p$ is true and $q$ is false",
+        "$p$ is false and $q$ is true",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "formula": "$p \\to q = F \\iff p = T \\text{ and } q = F$",
+      "concept": "Conditional Implication ($\\to$)",
+      "explanation": "A conditional statement $p \\to q$ (if $p$, then $q$) is only falsified when the hypothesis $p$ is true and the conclusion $q$ is false. Whenever $p$ is false, the implication is vacuously true."
+    },
+    {
+      "id": "u1-q04",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 4,
+      "prompt": "The truth value of a tautological proposition is",
+      "options": [
+        "Always false",
+        "Always true",
+        "Sometimes true",
+        "Sometimes false"
+      ],
+      "correctIndex": 1,
+      "formula": "$P \\equiv T \\text{ for all truth assignments}$",
+      "concept": "Tautology",
+      "explanation": "By definition, a tautology is a compound proposition that evaluates to true ($T$) under every possible truth assignment to its propositional variables (for example, $p \\lor \\neg p$)."
+    },
+    {
+      "id": "u1-q05",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 5,
+      "prompt": "The truth value of a contradiction proposition is",
+      "options": [
+        "Always False",
+        "Always True",
+        "Sometimes True",
+        "Sometimes False"
+      ],
+      "correctIndex": 0,
+      "formula": "$P \\equiv F \\text{ for all truth assignments}$",
+      "concept": "Contradiction",
+      "explanation": "A contradiction (or absurdity) is a compound proposition that evaluates to false ($F$) for every possible truth assignment of its variables (for example, $p \\land \\neg p$)."
+    },
+    {
+      "id": "u1-q06",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 6,
+      "prompt": "Which of the following propositions is a contingency?",
+      "options": [
+        "$p \\to q$",
+        "$p \\lor \\neg p$",
+        "$p \\land \\neg p$",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "formula": "Contingency: $\\exists$ assignment with $T$ and $\\exists$ assignment with $F$",
+      "concept": "Contingency",
+      "explanation": "A contingency is neither a tautology nor a contradiction. Here $p \\lor \\neg p$ is always true (tautology) and $p \\land \\neg p$ is always false (contradiction), whereas $p \\to q$ is true in 3 rows and false when $p=T, q=F$."
+    },
+    {
+      "id": "u1-q07",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 7,
+      "prompt": "The logical equivalent of $p \\to q$ is",
+      "options": [
+        "$q \\to p$",
+        "$p \\lor \\neg q$",
+        "$p \\land \\neg q$",
+        "$\\neg p \\lor q$"
+      ],
+      "correctIndex": 3,
+      "formula": "$p \\to q \\equiv \\neg p \\lor q$",
+      "concept": "Implication Equivalence",
+      "explanation": "Comparing truth tables: $\\neg p \\lor q$ is false only when $\\neg p = F$ (so $p = T$) and $q = F$, which matches the exact truth table of $p \\to q$."
+    },
+    {
+      "id": "u1-q08",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 8,
+      "prompt": "Which of the following is true",
+      "options": [
+        "$\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$",
+        "$\\neg(p \\land q) \\equiv \\neg p \\land \\neg q$",
+        "$\\neg(p \\lor q) \\equiv \\neg p \\lor \\neg q$",
+        "$\\neg(p \\to q) \\equiv \\neg p \\lor \\neg q$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$",
+      "concept": "De Morgan's Law",
+      "explanation": "By De Morgan's Law, negating a conjunction flips $\\land$ to $\\lor$ and negates both operands: $\\neg(p \\land q) \\equiv \\neg p \\lor \\neg q$."
+    },
+    {
+      "id": "u1-q09",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 9,
+      "prompt": "The contrapositive of $p \\to q$ is",
+      "options": [
+        "$\\neg p \\to \\neg q$",
+        "$\\neg q \\to \\neg p$",
+        "$q \\to p$",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\text{Contrapositive}(p \\to q) = \\neg q \\to \\neg p$",
+      "concept": "Contrapositive",
+      "explanation": "For an implication $p \\to q$, the contrapositive negates and swaps the hypothesis and conclusion: $\\neg q \\to \\neg p$. It is always logically equivalent to $p \\to q$."
+    },
+    {
+      "id": "u1-q10",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 10,
+      "prompt": "The converse of $p \\to q$ is",
+      "options": [
+        "$\\neg p \\to \\neg q$",
+        "$\\neg q \\to \\neg p$",
+        "$q \\to p$",
+        "None of these"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\text{Converse}(p \\to q) = q \\to p$",
+      "concept": "Converse",
+      "explanation": "The converse of $p \\to q$ swaps the hypothesis and conclusion without negating them, yielding $q \\to p$."
+    },
+    {
+      "id": "u1-q11",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 11,
+      "prompt": "The inverse of 'If today is Sunday then the library is closed.' is:",
+      "options": [
+        "If today is not Sunday, then the library is open.",
+        "If library is closed then its Sunday",
+        "If library is open then its not Sunday",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\text{Inverse}(p \\to q) = \\neg p \\to \\neg q$",
+      "concept": "Inverse of Implication",
+      "explanation": "Let $p$: 'today is Sunday' and $q$: 'the library is closed'. The inverse is $\\neg p \\to \\neg q$: 'If today is not Sunday, then the library is open (not closed).'"
+    },
+    {
+      "id": "u1-q12",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 12,
+      "prompt": "The converse of ‘If a number is divisible by 6, then it is divisible by 3.’ is:",
+      "options": [
+        "If a number is divisible by 3, then it is divisible by 6.",
+        "If a number is not divisible by 3, then it is divisible by 6.",
+        "If a number is divisible by 3, then it is not divisible by 6.",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\text{Converse}(p \\to q) = q \\to p$",
+      "concept": "Converse",
+      "explanation": "Swapping the hypothesis ($p$: divisible by 6) and conclusion ($q$: divisible by 3) gives $q \\to p$: 'If a number is divisible by 3, then it is divisible by 6.'"
+    },
+    {
+      "id": "u1-q13",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 13,
+      "prompt": "The contrapositive of “If the score is greater than 70, then distinction is awarded.” is:",
+      "options": [
+        "If distinction is not awarded, then the score is less than or equal to 70.",
+        "If distinction is awarded, then the score is greater than 70.",
+        "If the score is less than 70, then distinction is not awarded.",
+        "None of these"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\neg q \\to \\neg p$",
+      "concept": "Contrapositive",
+      "explanation": "Let $p$: 'score $> 70$' and $q$: 'distinction is awarded'. Then $\\neg q$ is 'distinction is not awarded' and $\\neg p$ is 'score $\\le 70$'. Thus $\\neg q \\to \\neg p$ is 'If distinction is not awarded, then the score is less than or equal to 70.'",
+      "extractionFlag": "Minor duplicate word 'is is' in original source option (a) cleaned."
+    },
+    {
+      "id": "u1-q14",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 14,
+      "prompt": "Let the domain be students in the class and let $C(x)$ denote “$x$ has studied calculus”, then the logical expression of “Every student in this class has studied calculus”, is",
+      "options": [
+        "$\\exists x\\, C(x)$",
+        "$\\forall x\\, C(x)$",
+        "$\\forall x\\, \\neg C(x)$",
+        "None of these"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\forall x\\, C(x)$",
+      "concept": "Universal Quantification",
+      "explanation": "The phrase 'Every student in this class' requires the universal quantifier $\\forall x$ over the domain of students in the class, giving $\\forall x\\, C(x)$."
+    },
+    {
+      "id": "u1-q15",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 15,
+      "prompt": "Let the domain be creatures. Let $L(x)$ denote “$x$ is a lion” and $F(x)$ denote “$x$ is fierce.” then the logical expression of “All lions are fierce” is",
+      "options": [
+        "$\\forall x\\, L(x) \\to F(x)$",
+        "$\\forall x\\, L(x) \\land F(x)$",
+        "$\\exists x\\, L(x) \\to F(x)$",
+        "$\\forall x\\, F(x) \\to L(x)$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\forall x\\, (L(x) \\to F(x))$",
+      "concept": "Restricted Universal Quantification",
+      "explanation": "Universal statements of the form 'All $A$ are $B$' translate to $\\forall x\\, (L(x) \\to F(x))$: for every creature $x$, if $x$ is a lion, then $x$ is fierce. Using $\\land$ would incorrectly assert that every creature in the universe is a fierce lion."
+    },
+    {
+      "id": "u1-q16",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 16,
+      "prompt": "Let the domain be people and let $P(x)$ denote “$x$ is perfect.” then the logical expression of “No one is perfect” is",
+      "options": [
+        "$\\exists x\\, P(x)$",
+        "$\\forall x\\, P(x)$",
+        "$\\forall x\\, \\neg P(x)$",
+        "$\\exists x\\, \\neg P(x)$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\neg\\exists x\\, P(x) \\equiv \\forall x\\, \\neg P(x)$",
+      "concept": "Negated Existential Quantifier",
+      "explanation": "'No one is perfect' means there does not exist a person who is perfect ($\\neg \\exists x\\, P(x)$), which by quantifier negation is equivalent to $\\forall x\\, \\neg P(x)$."
+    },
+    {
+      "id": "u1-q17",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 17,
+      "prompt": "Let the domain be students at your school. Let $P(x)$ denote “$x$ can speak Russian” and $Q(x)$ denote “$x$ knows C++.” then the logical expression of “Every student can speak Russian or knows C++” is",
+      "options": [
+        "$\\exists x\\, (P(x) \\lor Q(x))$",
+        "$\\forall x\\, (P(x) \\lor Q(x))$",
+        "$\\forall x\\, (P(x) \\land Q(x))$",
+        "$\\forall x\\, (P(x) \\to Q(x))$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\forall x\\, (P(x) \\lor Q(x))$",
+      "concept": "Quantifiers with Connectives",
+      "explanation": "'Every student' uses $\\forall x$, and 'can speak Russian or knows C++' uses the disjunction $P(x) \\lor Q(x)$, yielding $\\forall x\\, (P(x) \\lor Q(x))$."
+    },
+    {
+      "id": "u1-q18",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 18,
+      "prompt": "Which rules of inference can be applied to validate the following argument. “Kangaroos live in Australia and are marsupials. Therefore, kangaroos are marsupials.”",
+      "options": [
+        "Modus Ponens",
+        "Simplification",
+        "Addition",
+        "Modus Tollens"
+      ],
+      "correctIndex": 1,
+      "formula": "$p \\land q \\vdash q$",
+      "concept": "Rule of Simplification",
+      "explanation": "The premise has the conjunctive form $p \\land q$ ($p$: kangaroos live in Australia, $q$: kangaroos are marsupials). Concluding $q$ from $p \\land q$ is the rule of Simplification."
+    },
+    {
+      "id": "u1-q19",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 19,
+      "prompt": "Which rules of inference can be applied to validate the following argument. “Seetha is an excellent swimmer. If Seetha is an excellent swimmer, then she can work as a lifeguard. Therefore, Seetha can work as a lifeguard.”",
+      "options": [
+        "Modus Ponens",
+        "Disjunctive Syllogism",
+        "Simplification",
+        "Modus Tollens"
+      ],
+      "correctIndex": 0,
+      "formula": "$p,\\; p \\to q \\vdash q$",
+      "concept": "Modus Ponens",
+      "explanation": "Given $p$ ('Seetha is an excellent swimmer') and $p \\to q$ ('If $p$, then she can work as a lifeguard'), inferring $q$ is the classic Modus Ponens rule of inference."
+    },
+    {
+      "id": "u1-q20",
+      "unit": 1,
+      "unitTitle": "Mathematical Logic",
+      "number": 20,
+      "prompt": "Which rules of inference can be applied to validate the following argument. “Krishna will not travel abroad. Krishna will work at a computer company or he will travel abroad. Therefore, Krishna will work at a computer company.”",
+      "options": [
+        "Disjunctive Syllogism",
+        "Modus Ponens",
+        "Addition",
+        "Simplification"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\neg q,\\; p \\lor q \\vdash p$",
+      "concept": "Disjunctive Syllogism",
+      "explanation": "We are given $\\neg q$ ('Krishna will not travel abroad') and $p \\lor q$ ('Krishna will work at a computer company or travel abroad'). Eliminating $q$ to conclude $p$ is Disjunctive Syllogism."
+    },
+    {
+      "id": "u2-q01",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 1,
+      "prompt": "A relation $R$ on a set $A$ is reflexive if",
+      "options": [
+        "$aRb \\Rightarrow bRa$",
+        "$aRa,\\; \\forall a \\in A$",
+        "$aRb \\text{ and } bRc \\Rightarrow aRc$",
+        "$aRb \\Rightarrow bRa \\text{ then } a=b$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\forall a \\in A,\\; (a, a) \\in R$",
+      "concept": "Reflexive Relation",
+      "explanation": "A relation $R$ on $A$ is reflexive if every element $a \\in A$ is related to itself, i.e., $aRa$ for all $a \\in A$."
+    },
+    {
+      "id": "u2-q02",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 2,
+      "prompt": "A relation $R$ is symmetric if",
+      "options": [
+        "$aRb \\Rightarrow bRa$",
+        "$aRb \\Rightarrow a=a$",
+        "$aRb \\text{ and } bRc \\Rightarrow aRc$",
+        "$aRb \\Rightarrow bRa \\text{ then } a=b$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\forall a, b \\in A,\\; aRb \\Rightarrow bRa$",
+      "concept": "Symmetric Relation",
+      "explanation": "A relation $R$ is symmetric if whenever $a$ is related to $b$, $b$ is also related to $a$: $aRb \\Rightarrow bRa$."
+    },
+    {
+      "id": "u2-q03",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 3,
+      "prompt": "Which property defines an antisymmetric relation?",
+      "options": [
+        "$aRb \\Rightarrow bRa$",
+        "$aRb \\text{ and } bRa \\Rightarrow a=b$",
+        "$aRb \\text{ and } bRc \\Rightarrow aRc$",
+        "$aRa,\\; \\forall a \\in A$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\forall a, b \\in A,\\; (aRb \\land bRa) \\Rightarrow a = b$",
+      "concept": "Antisymmetric Relation",
+      "explanation": "A relation $R$ is antisymmetric if no two distinct elements are mutually related: whenever both $(a, b) \\in R$ and $(b, a) \\in R$, we must have $a = b$."
+    },
+    {
+      "id": "u2-q04",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 4,
+      "prompt": "Which of the following is necessary for a relation to be an equivalence relation?",
+      "options": [
+        "Reflexive and symmetric only",
+        "Symmetric and transitive only",
+        "Reflexive, symmetric and transitive",
+        "Irreflexive, symmetric and transitive"
+      ],
+      "correctIndex": 2,
+      "formula": "Equivalence $\\iff$ Reflexive $\\land$ Symmetric $\\land$ Transitive",
+      "concept": "Equivalence Relation",
+      "explanation": "By definition, a relation $R$ on a set $A$ is an equivalence relation if and only if it satisfies all three properties: reflexivity, symmetry, and transitivity."
+    },
+    {
+      "id": "u2-q05",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 5,
+      "prompt": "A relation that is reflexive, antisymmetric and transitive is called",
+      "options": [
+        "Equivalence relation",
+        "Partial order relation",
+        "Symmetric relation",
+        "Irreflexive relation"
+      ],
+      "correctIndex": 1,
+      "formula": "Partial Order $\\iff$ Reflexive $\\land$ Antisymmetric $\\land$ Transitive",
+      "concept": "Partial Order Relation",
+      "explanation": "A relation that is reflexive, antisymmetric, and transitive is called a partial order (or partial ordering), and $(A, R)$ is a poset."
+    },
+    {
+      "id": "u2-q06",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 6,
+      "prompt": "Let $A = \\{1, 2, 3\\}$ and $R = \\{(1, 1), (2, 2), (3, 3)\\}$ be a relation on $A$. Then the relation $R$ is",
+      "options": [
+        "Only reflexive and antisymmetric",
+        "Only reflexive, symmetric and transitive",
+        "Only reflexive, antisymmetric and transitive",
+        "Reflexive, symmetric, antisymmetric and transitive"
+      ],
+      "correctIndex": 3,
+      "formula": "$I_A = \\{(a,a) : a \\in A\\}$",
+      "concept": "Identity Relation Properties",
+      "explanation": "The identity relation $R = \\{(1,1),(2,2),(3,3)\\}$ contains $(a,a)$ for every $a \\in A$ (reflexive). It has no off-diagonal pairs, so $aRb \\Rightarrow bRa$ holds trivially (symmetric), $aRb \\land bRa \\Rightarrow a=b$ holds (antisymmetric), and $aRb \\land bRc \\Rightarrow aRc$ holds (transitive).",
+      "extractionFlag": "Source text wrote `R={1, 1, 2, 2, (3, 3)}` missing parentheses on the first two ordered pairs."
+    },
+    {
+      "id": "u2-q07",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 7,
+      "prompt": "The matrix representation of a relation $R = \\{(1, 1), (1, 3), (2, 1), (3, 3)\\}$ on a set $A = \\{1, 2, 3\\}$ is",
+      "options": [
+        "101100001",
+        "111100001",
+        "001100001",
+        "101101001"
+      ],
+      "correctIndex": 0,
+      "formula": "$M_{ij} = 1 \\text{ if } (i,j) \\in R,\\; 0 \\text{ otherwise}$",
+      "concept": "Relation Matrix",
+      "explanation": "Forming the $3\\times 3$ matrix $M_R$ with rows and columns indexed by $1, 2, 3$: Row 1 has 1s at columns 1, 3 (`101`); Row 2 has a 1 at column 1 (`100`); Row 3 has a 1 at column 3 (`001`). Concatenated row-wise, this gives `101100001`."
+    },
+    {
+      "id": "u2-q08",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 8,
+      "prompt": "The matrix representation of a relation $R = \\{(1, 1), (1, 2), (1, 3), (2, 1), (2, 3), (3, 3)\\}$ on a set $A = \\{1, 2, 3\\}$ is",
+      "options": [
+        "101100001",
+        "111101001",
+        "001100001",
+        "101101001"
+      ],
+      "correctIndex": 1,
+      "formula": "$M_{ij} = 1 \\text{ if } (i,j) \\in R,\\; 0 \\text{ otherwise}$",
+      "concept": "Relation Matrix",
+      "explanation": "Row 1: $(1,1),(1,2),(1,3) \\to 111$. Row 2: $(2,1),(2,3) \\to 101$. Row 3: $(3,3) \\to 001$. Reading row-by-row gives `111101001`."
+    },
+    {
+      "id": "u2-q09",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 9,
+      "prompt": "Let $A$ be set of all real numbers. Then which of the following is poset?",
+      "options": [
+        "$(A, \\le)$",
+        "$(A, <)$",
+        "$(A, >)$",
+        "$(A, \\ne)$"
+      ],
+      "correctIndex": 0,
+      "formula": "$(A, \\le)$: reflexive, antisymmetric, transitive",
+      "concept": "Partially Ordered Set (Poset)",
+      "explanation": "The relation $\\le$ on $\\mathbb{R}$ is reflexive ($a \\le a$), antisymmetric ($a \\le b \\land b \\le a \\Rightarrow a = b$), and transitive ($a \\le b \\land b \\le c \\Rightarrow a \\le c$). Strict inequalities $<, >$ and $\\ne$ are not reflexive."
+    },
+    {
+      "id": "u2-q10",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 10,
+      "prompt": "In a poset $(\\{1, 2, 3, 6, 12\\}, \\mid)$, the least and greatest elements respectively",
+      "options": [
+        "$1, 12$",
+        "$12, 1$",
+        "$6, 1$",
+        "Not exists"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\text{Least } m: m \\mid x \\;\\forall x; \\quad \\text{Greatest } M: x \\mid M \\;\\forall x$",
+      "concept": "Least & Greatest Elements",
+      "explanation": "In the divisibility poset on $\\{1, 2, 3, 6, 12\\}$, $1$ divides every element in the set (so $1$ is the least element), and every element divides $12$ (so $12$ is the greatest element).",
+      "extractionFlag": "Original source listed option labels as `a, a, c, c`; normalized to standard a, b, c, d."
+    },
+    {
+      "id": "u2-q11",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 11,
+      "prompt": "In a poset $(\\{1, 2, 4, 8, 16\\}, \\mid)$, the greatest and least elements respectively",
+      "options": [
+        "$1, 16$",
+        "$16, 1$",
+        "$2, 16$",
+        "Not exists"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\text{Greatest } = 16,\\; \\text{Least } = 1$",
+      "concept": "Least & Greatest Elements",
+      "explanation": "Note the requested order: greatest element first, then least element. Every element divides $16$ (greatest) and $1$ divides every element (least), giving $16, 1$.",
+      "extractionFlag": "Original source listed option labels as `a, a, c, c`; normalized to standard a, b, c, d."
+    },
+    {
+      "id": "u2-q12",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 12,
+      "prompt": "The GLB of $c, d, e$ in the Hasse diagram given below is",
+      "options": [
+        "does not exist",
+        "$c$",
+        "$a$",
+        "$b$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\text{GLB}(B) = \\text{greatest element of } \\{x : x \\le y \\;\\forall y \\in B\\}$",
+      "concept": "Greatest Lower Bound (GLB / Infimum)",
+      "explanation": "The lower bounds of $B = \\{c, d, e\\}$ in the Hasse diagram are $\\{c, a, b\\}$ because $a \\le c$ and $b \\le c$, and $c$ lies below both $d$ and $e$. Among $\\{c, a, b\\}$, $c$ is greater than both $a$ and $b$, so $\\text{GLB}(c, d, e) = c$.",
+      "diagramId": "hasse-iv"
+    },
+    {
+      "id": "u2-q13",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 13,
+      "prompt": "The LUB of $c, d, e$ in the Hasse diagram given below is",
+      "options": [
+        "$c$",
+        "$d$",
+        "$g$",
+        "$f$"
+      ],
+      "correctIndex": 3,
+      "formula": "$\\text{LUB}(B) = \\text{least element of } \\{x : y \\le x \\;\\forall y \\in B\\}$",
+      "concept": "Least Upper Bound (LUB / Supremum)",
+      "explanation": "The upper bounds of $B = \\{c, d, e\\}$ are $\\{f, g, h\\}$, since $f$ lies above $d$ and $e$ (and hence $c$). Because $f \\le g$ and $f \\le h$, $f$ is the least upper bound: $\\text{LUB}(c, d, e) = f$.",
+      "diagramId": "hasse-iv"
+    },
+    {
+      "id": "u2-q14",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 14,
+      "prompt": "The maximal element of the poset $(A, R)$ represented in the Hasse diagram below is",
+      "options": [
+        "$G$",
+        "$A$",
+        "$F$",
+        "$C$"
+      ],
+      "correctIndex": 0,
+      "formula": "Maximal element $m$: $\\nexists x \\in A$ with $m < x$",
+      "concept": "Maximal Element",
+      "explanation": "An element in a Hasse diagram is maximal if no upward edge leaves it. All paths in the diagram terminate at $G$ at the top, so $G$ is the unique maximal element.",
+      "diagramId": "hasse-max"
+    },
+    {
+      "id": "u2-q15",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 15,
+      "prompt": "The minimal element of the poset $(A, R)$ represented in the Hasse diagram below is",
+      "options": [
+        "$5$",
+        "does not exist",
+        "$2$",
+        "$1$"
+      ],
+      "correctIndex": 3,
+      "formula": "Minimal element $m$: $\\nexists x \\in A$ with $x < m$",
+      "concept": "Minimal Element",
+      "explanation": "An element in a Hasse diagram is minimal if no element lies below it. Here $1$ is at the bottom of the diagram with an edge going up to $2$, so $1$ is the minimal element.",
+      "diagramId": "hasse-i"
+    },
+    {
+      "id": "u2-q16",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 16,
+      "prompt": "If $S$ is the set of all people in the world and $(a, b) \\in R$ if and only if $a$ is taller than $b$, where $a$ and $b$ are people, then $R$ is",
+      "options": [
+        "reflexive",
+        "symmetric",
+        "irreflexive",
+        "equivalence relation"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\forall a \\in S,\\; (a, a) \\notin R$",
+      "concept": "Irreflexive Relation",
+      "explanation": "No person can be strictly taller than themselves, so $(a, a) \\notin R$ for every $a \\in S$. Therefore $R$ is irreflexive (and also asymmetric and transitive)."
+    },
+    {
+      "id": "u2-q17",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 17,
+      "prompt": "If $S$ is the set of all people in the world and $(a, b) \\in R$ if and only if $a$ is older than $b$, where $a$ and $b$ are people, then $R$ is",
+      "options": [
+        "transitive",
+        "reflexive",
+        "symmetric",
+        "both reflexive and transitive"
+      ],
+      "correctIndex": 0,
+      "formula": "$(aRb \\land bRc) \\Rightarrow aRc$",
+      "concept": "Transitive Relation",
+      "explanation": "If $a$ is older than $b$ and $b$ is older than $c$, then $a$ is necessarily older than $c$. Hence $R$ is transitive. It is neither reflexive nor symmetric."
+    },
+    {
+      "id": "u2-q18",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 18,
+      "prompt": "In $(\\{1, 2, 3, 6\\}, \\mid)$, the greatest element is",
+      "options": [
+        "$1$",
+        "$3$",
+        "$6$",
+        "$2$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\forall x \\in A,\\; x \\mid 6$",
+      "concept": "Greatest Element",
+      "explanation": "Since $1 \\mid 6$, $2 \\mid 6$, $3 \\mid 6$, and $6 \\mid 6$, every element divides $6$. Thus $6$ is the greatest element of this poset."
+    },
+    {
+      "id": "u2-q19",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 19,
+      "prompt": "The Hasse diagram given below is",
+      "options": [
+        "equivalence relation",
+        "only partially ordered relation",
+        "both partially ordered relation and lattice",
+        "both equivalence and partial order relation"
+      ],
+      "correctIndex": 2,
+      "formula": "Total order $\\implies$ Poset and Lattice",
+      "concept": "Chain Poset & Lattice",
+      "explanation": "The diagram is a linear chain ($4 < 3 < 2 < 1$ or vice versa), which is a totally ordered poset. Every pair of elements has both a unique LUB ($\\max$) and a unique GLB ($\\min$), so it is both a partially ordered relation and a lattice.",
+      "diagramId": "hasse-chain"
+    },
+    {
+      "id": "u2-q20",
+      "unit": 2,
+      "unitTitle": "Relations",
+      "number": 20,
+      "prompt": "The Hasse diagram given below is",
+      "options": [
+        "equivalence relation",
+        "partially ordered relation and lattice.",
+        "partially ordered relation and but not lattice",
+        "both equivalence and partial order relation"
+      ],
+      "correctIndex": 2,
+      "formula": "Lattice $\\iff \\forall a,b,\\; \\exists\\,\\text{LUB}(a,b) \\text{ and } \\exists\\,\\text{GLB}(a,b)$",
+      "concept": "Poset vs Lattice",
+      "explanation": "Any Hasse diagram represents a partial order (poset). However, the pair $\\{1, 2\\}$ at the bottom has no common lower bound, so $\\text{GLB}(1, 2)$ does not exist. Therefore, it is a partially ordered relation, but not a lattice.",
+      "diagramId": "hasse-nonlattice"
+    },
+    {
+      "id": "u3-q01",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 1,
+      "prompt": "Let $\\mathbb{R}$ be the set of real numbers and define a binary operation $*$ by $a * b = a - b$, $a, b \\in \\mathbb{R}$. Which of the following statements is correct?",
+      "options": [
+        "$\\mathbb{R}^*$ is an abelian group",
+        "$\\mathbb{R}^*$ is a group but not abelian",
+        "$\\mathbb{R}^*$ is not a group because the operation is not associative",
+        "$\\mathbb{R}^*$ is not a group because it has no identity element"
+      ],
+      "correctIndex": 2,
+      "formula": "$(a - b) - c \\neq a - (b - c)$",
+      "concept": "Group Axioms (Associativity)",
+      "explanation": "Checking group axioms in order: subtraction on $\\mathbb{R}$ is closed, but associativity fails immediately since $(5 - 3) - 2 = 0 \\neq 5 - (3 - 2) = 4$. Hence $(\\mathbb{R}, *)$ is not a group (0 acts as a right identity $a - 0 = a$, not a left identity)."
+    },
+    {
+      "id": "u3-q02",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 2,
+      "prompt": "Consider $(\\mathbb{Z}, -)$, where $-$ denotes subtraction. Which property does the operation satisfy?",
+      "options": [
+        "Commutativity only",
+        "Associativity only",
+        "Closure only",
+        "Both associativity and commutativity"
+      ],
+      "correctIndex": 2,
+      "formula": "$a, b \\in \\mathbb{Z} \\implies a - b \\in \\mathbb{Z}$",
+      "concept": "Closure Property",
+      "explanation": "The difference of any two integers is always an integer, so $(\\mathbb{Z}, -)$ satisfies closure. However, subtraction is neither commutative ($3 - 5 \\ne 5 - 3$) nor associative."
+    },
+    {
+      "id": "u3-q03",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 3,
+      "prompt": "Consider $(\\mathbb{R}, +)$. Which of the following properties does it satisfy?",
+      "options": [
+        "Closure, associativity, identity and inverses, but not commutativity",
+        "Closure, associativity, identity, inverses and commutativity",
+        "Closure and identity only",
+        "Associativity and commutativity only"
+      ],
+      "correctIndex": 1,
+      "formula": "$(\\mathbb{R}, +)$ is an abelian group",
+      "concept": "Abelian Group Properties",
+      "explanation": "Following the notation of Q2 (`Z-` for $(\\mathbb{Z}, -)$), `R+` denotes $(\\mathbb{R}, +)$: real numbers under addition satisfy closure, associativity, identity ($0$), inverses ($-a$), and commutativity ($a + b = b + a$)."
+    },
+    {
+      "id": "u3-q04",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 4,
+      "prompt": "Which of the following correctly describes $(\\mathbb{R}, +)$?",
+      "options": [
+        "It is a semigroup but not a group",
+        "It is a group but not an abelian group",
+        "It is an abelian group",
+        "It is not a binary algebraic structure"
+      ],
+      "correctIndex": 2,
+      "formula": "$(\\mathbb{R}, +)$: Group + Commutativity",
+      "concept": "Abelian Group",
+      "explanation": "Since $(\\mathbb{R}, +)$ satisfies all four group axioms (closure, associativity, identity $0$, inverse $-a$) as well as commutativity, it is an abelian group."
+    },
+    {
+      "id": "u3-q05",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 5,
+      "prompt": "Which of the following statements is true for the set of real numbers $\\mathbb{R}$ under multiplication?",
+      "options": [
+        "Multiplication is not closed on $\\mathbb{R}$",
+        "Multiplication is closed and associative on $\\mathbb{R}$",
+        "Every real number has a multiplicative inverse in $\\mathbb{R}$",
+        "$(\\mathbb{R}, \\times)$ is a group"
+      ],
+      "correctIndex": 1,
+      "formula": "$a \\cdot b \\in \\mathbb{R}$ and $(a \\cdot b) \\cdot c = a \\cdot (b \\cdot c)$",
+      "concept": "Monoid / Group Failure at 0",
+      "explanation": "Multiplication on $\\mathbb{R}$ is closed and associative (with identity $1$). However, $0 \\in \\mathbb{R}$ has no multiplicative inverse, so $(\\mathbb{R}, \\times)$ is not a group."
+    },
+    {
+      "id": "u3-q06",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 6,
+      "prompt": "If $G$ is a group and $g \\in G$, the order of $g$ is defined as:",
+      "options": [
+        "The smallest positive integer $n$ such that $g^n = e$.",
+        "The largest positive integer $n$ such that $g^n = e$.",
+        "The smallest positive integer $n$ such that $g^n = g$.",
+        "The largest positive integer $n$ such that $g^n = g$."
+      ],
+      "correctIndex": 0,
+      "formula": "$o(g) = \\min\\{n \\in \\mathbb{Z}^+ : g^n = e\\}$",
+      "concept": "Order of an Element",
+      "explanation": "The order of an element $g$ in a group $G$ is the smallest positive integer $n$ for which $g^n = e$ (where $e$ is the identity element)."
+    },
+    {
+      "id": "u3-q07",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 7,
+      "prompt": "In a group $G$, an element $a$ has order 2 if:",
+      "options": [
+        "$a = e$",
+        "$a^2 = a$",
+        "$a^2 = e$",
+        "none of these"
+      ],
+      "correctIndex": 2,
+      "formula": "$o(a) = 2 \\implies a^2 = e \\; (a \\neq e)$",
+      "concept": "Order 2 Element",
+      "explanation": "An element $a$ of order $2$ satisfies $a^2 = e$ (with $a \\neq e$, since $o(e) = 1$). Among the given options, $a^2 = e$ is the defining condition."
+    },
+    {
+      "id": "u3-q08",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 8,
+      "prompt": "The order of a subgroup $H$ of a finite group $G$ is",
+      "options": [
+        "Equal to the order of $G$",
+        "Less than the order of $G$",
+        "A divisor of the order of $G$",
+        "Greater than the order of $G$"
+      ],
+      "correctIndex": 2,
+      "formula": "$|H| \\mid |G|$",
+      "concept": "Lagrange's Theorem",
+      "explanation": "By Lagrange's Theorem, if $H$ is any subgroup of a finite group $G$, then the order of $H$ divides the order of $G$."
+    },
+    {
+      "id": "u3-q09",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 9,
+      "prompt": "A group $G$ has order 12. Which of the following cannot be the order of a subgroup of $G$?",
+      "options": [
+        "$1$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "correctIndex": 3,
+      "formula": "$|H| \\mid 12 \\implies |H| \\in \\{1, 2, 3, 4, 6, 12\\}$",
+      "concept": "Lagrange's Theorem Application",
+      "explanation": "By Lagrange's Theorem, any subgroup order must divide $|G| = 12$. Since $1, 3,$ and $4$ divide $12$ while $5$ does not, $5$ cannot be the order of a subgroup."
+    },
+    {
+      "id": "u3-q10",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 10,
+      "prompt": "If $|G| = 60$ and $|H| = 12$, then the number of left cosets of $H$ in $G$ is",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$12$"
+      ],
+      "correctIndex": 1,
+      "formula": "$[G : H] = \\frac{|G|}{|H|}$",
+      "concept": "Index of a Subgroup (Cosets)",
+      "explanation": "The number of distinct left cosets of $H$ in $G$ is the index $[G:H] = |G| / |H| = 60 / 12 = 5$."
+    },
+    {
+      "id": "u3-q11",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 11,
+      "prompt": "If $|G| = 48$ and $|H| = 6$, then the number of right cosets of $H$ in $G$ is",
+      "options": [
+        "$8$",
+        "$6$",
+        "$12$",
+        "$48$"
+      ],
+      "correctIndex": 0,
+      "formula": "$[G : H] = \\frac{|G|}{|H|}$",
+      "concept": "Index of a Subgroup (Cosets)",
+      "explanation": "The number of distinct right cosets equals the index $[G:H] = |G| / |H| = 48 / 6 = 8$."
+    },
+    {
+      "id": "u3-q12",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 12,
+      "prompt": "The union of two subgroup $H$ and $K$ of a group $G$ is always:",
+      "options": [
+        "A subgroup of $G$",
+        "A normal subgroup of $G$",
+        "A subset of $G$, but not necessarily a subgroup",
+        "A cyclic group"
+      ],
+      "correctIndex": 2,
+      "formula": "$H \\cup K \\subseteq G$",
+      "concept": "Union of Subgroups",
+      "explanation": "While $H \\cup K$ is always a subset of $G$, it is generally not closed under the group operation unless one subgroup is contained in the other."
+    },
+    {
+      "id": "u3-q13",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 13,
+      "prompt": "Let $G$ be a group and $H \\subseteq G$. Which condition is sufficient to prove that $H$ is a subgroup of $G$?",
+      "options": [
+        "$H$ is non-empty and closed under the group operation",
+        "$H$ is non-empty and $ab^{-1} \\in H$ for all $a, b \\in H$",
+        "$H$ contains the identity element only",
+        "$H$ contains at least two elements"
+      ],
+      "correctIndex": 1,
+      "formula": "$H \\neq \\emptyset \\text{ and } \\forall a, b \\in H,\\; ab^{-1} \\in H$",
+      "concept": "One-Step Subgroup Test",
+      "explanation": "By the one-step subgroup criterion, a non-empty subset $H \\subseteq G$ is a subgroup if and only if $ab^{-1} \\in H$ for all $a, b \\in H$."
+    },
+    {
+      "id": "u3-q14",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 14,
+      "prompt": "If $H$ and $K$ are subgroups of a group $G$, then $H \\cap K$ is:",
+      "options": [
+        "Always a subgroup of $G$",
+        "Never a subgroup of $G$",
+        "A subgroup only when $H = K$",
+        "A normal subgroup of $G$"
+      ],
+      "correctIndex": 0,
+      "formula": "$H \\le G,\\; K \\le G \\implies H \\cap K \\le G$",
+      "concept": "Intersection of Subgroups",
+      "explanation": "The intersection $H \\cap K$ always contains the identity $e$ and is closed under products and inverses, so it is always a subgroup of $G$."
+    },
+    {
+      "id": "u3-q15",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 15,
+      "prompt": "Let $H$ and $K$ be subgroups of $G$. The union $H \\cup K$ is:",
+      "options": [
+        "Always a subgroup",
+        "Always a cyclic subgroup",
+        "A subgroup if and only if $H \\subseteq K$ or $K \\subseteq H$",
+        "Never a subgroup"
+      ],
+      "correctIndex": 2,
+      "formula": "$H \\cup K \\le G \\iff H \\subseteq K \\text{ or } K \\subseteq H$",
+      "concept": "Union of Subgroups Theorem",
+      "explanation": "A union of two subgroups $H \\cup K$ forms a subgroup of $G$ if and only if one is a subset of the other ($H \\subseteq K$ or $K \\subseteq H$)."
+    },
+    {
+      "id": "u3-q16",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 16,
+      "prompt": "A parity-check matrix is mainly used to:",
+      "options": [
+        "Generate the message bits",
+        "Detect errors in a received codeword",
+        "Compress the transmitted data",
+        "Encrypt the message"
+      ],
+      "correctIndex": 1,
+      "formula": "$H r^T = \\mathbf{0} \\iff r \\text{ is a valid codeword}$",
+      "concept": "Parity-Check Matrix",
+      "explanation": "In linear block coding, the parity-check matrix $H$ checks whether a received word $r$ satisfies all parity equations ($H r^T = 0$), thereby detecting transmission errors."
+    },
+    {
+      "id": "u3-q17",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 17,
+      "prompt": "The Hamming distance between two binary codewords is the number of:",
+      "options": [
+        "Common positions",
+        "Zero positions",
+        "Positions in which the corresponding symbols differ",
+        "Symbols in the longer word"
+      ],
+      "correctIndex": 2,
+      "formula": "$d(x, y) = |\\{i : x_i \\neq y_i\\}|$",
+      "concept": "Hamming Distance",
+      "explanation": "The Hamming distance $d(x, y)$ between two codewords of equal length is defined as the number of bit positions at which their corresponding symbols differ."
+    },
+    {
+      "id": "u3-q18",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 18,
+      "prompt": "If $x = 101101$ and $y = 100001$, then the Hamming distance $d(x, y)$ is:",
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "correctIndex": 1,
+      "formula": "$d(x, y) = \\text{wt}(x \\oplus y)$",
+      "concept": "Hamming Distance Calculation",
+      "explanation": "Comparing $x = 101101$ and $y = 100001$ bit-by-bit: $x \\oplus y = 001100$, which has weight $2$ (differing at positions 3 and 4). Thus $d(x, y) = 2$."
+    },
+    {
+      "id": "u3-q19",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 19,
+      "prompt": "A generator matrix $G$ is mainly used to:",
+      "options": [
+        "Generate codewords from message vectors",
+        "Detect all errors directly",
+        "Calculate only the Hamming distance",
+        "Remove parity bits"
+      ],
+      "correctIndex": 0,
+      "formula": "$c = mG$",
+      "concept": "Generator Matrix",
+      "explanation": "For a linear $(n, k)$ code, a $k \\times n$ generator matrix $G$ encodes a $k$-bit message vector $m$ into an $n$-bit codeword $c = mG$."
+    },
+    {
+      "id": "u3-q20",
+      "unit": 3,
+      "unitTitle": "Groups and Coding Theory",
+      "number": 20,
+      "prompt": "The parity-check matrix $H$ of a linear code is used to:",
+      "options": [
+        "Generate the original message",
+        "Detect errors using the syndrome",
+        "Increase the code length",
+        "Reduce the Hamming distance"
+      ],
+      "correctIndex": 1,
+      "formula": "$s = r H^T$",
+      "concept": "Syndrome Decoding",
+      "explanation": "Multiplying a received vector $r$ by $H^T$ produces the syndrome $s = r H^T$. A non-zero syndrome indicates an error, and the syndrome pattern identifies the error coset."
+    },
+    {
+      "id": "u4-q01",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 1,
+      "prompt": "The coefficient of $x^5 y^2$ in the expansion of $(x + y)^7$ is:",
+      "options": [
+        "$7$",
+        "$14$",
+        "$21$",
+        "$35$"
+      ],
+      "correctIndex": 2,
+      "formula": "$(x+y)^n = \\sum_{r=0}^n \\binom{n}{r} x^{n-r} y^r$",
+      "concept": "Binomial Theorem",
+      "explanation": "In $(x+y)^7$, the term with $x^5 y^2$ corresponds to $r = 2$. Its coefficient is $\\binom{7}{2} = \\frac{7 \\times 6}{2 \\times 1} = 21$."
+    },
+    {
+      "id": "u4-q02",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 2,
+      "prompt": "In the multinomial expansion of $(x_1 + x_2 + \\cdots + x_k)^n$, every term corresponds to",
+      "options": [
+        "A permutation of $n$ objects",
+        "A partition of $n$ into non-negative integers",
+        "A subset of size $n$",
+        "A binary sequence"
+      ],
+      "correctIndex": 1,
+      "formula": "$n_1 + n_2 + \\cdots + n_k = n,\\; n_i \\ge 0$",
+      "concept": "Multinomial Theorem",
+      "explanation": "Each term in $(x_1 + \\cdots + x_k)^n$ has the form $\\binom{n}{n_1,\\dots,n_k} x_1^{n_1}\\cdots x_k^{n_k}$, where the exponents $(n_1,\\dots,n_k)$ partition $n$ into $k$ non-negative integers."
+    },
+    {
+      "id": "u4-q03",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 3,
+      "prompt": "The number of distinct terms in the expansion of $(x + y + z)^8$ is",
+      "options": [
+        "$C(10, 2)$",
+        "$C(11, 3)$",
+        "$3^8$",
+        "$C(8, 3)$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\text{Number of terms} = \\binom{n + k - 1}{k - 1}$",
+      "concept": "Multinomial Term Count",
+      "explanation": "With $n = 8$ and $k = 3$ variables, the number of non-negative integer solutions to $a + b + c = 8$ is $\\binom{8 + 3 - 1}{3 - 1} = C(10, 2)$."
+    },
+    {
+      "id": "u4-q04",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 4,
+      "prompt": "The number of terms in the expansion of $(x + y + z)^6$ is",
+      "options": [
+        "$21$",
+        "$28$",
+        "$27$",
+        "$36$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\binom{n + k - 1}{k - 1} = \\binom{6 + 3 - 1}{3 - 1}$",
+      "concept": "Multinomial Term Count",
+      "explanation": "Using $n = 6$ and $k = 3$, the number of distinct terms is $\\binom{8}{2} = \\frac{8 \\times 7}{2} = 28$."
+    },
+    {
+      "id": "u4-q05",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 5,
+      "prompt": "Selecting 10 identical chocolates from 6 flavours is equivalent to",
+      "options": [
+        "Selecting without repetition",
+        "Permuting six objects",
+        "Distributing 10 identical objects among 6 distinct boxes",
+        "Choosing ordered pairs"
+      ],
+      "correctIndex": 2,
+      "formula": "$x_1 + x_2 + \\cdots + x_6 = 10,\\; x_i \\ge 0$",
+      "concept": "Combinations with Repetition (Stars & Bars)",
+      "explanation": "Choosing 10 chocolates from 6 flavours with repetition allowed is modelled by $x_1 + \\cdots + x_6 = 10$ ($x_i \\ge 0$), which is equivalent to distributing 10 identical objects into 6 distinct boxes."
+    },
+    {
+      "id": "u4-q06",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 6,
+      "prompt": "The number of positive integer solutions of $x + y + z + w = 12$ is",
+      "options": [
+        "$C(15, 3)$",
+        "$C(16, 4)$",
+        "$C(12, 4)$",
+        "$C(11, 3)$"
+      ],
+      "correctIndex": 3,
+      "formula": "$\\text{Positive solutions} = \\binom{n - 1}{k - 1}$",
+      "concept": "Positive Integer Solutions",
+      "explanation": "For $x_1 + \\cdots + x_k = n$ with $x_i \\ge 1$, the number of solutions is $\\binom{n - 1}{k - 1}$. Here $n = 12, k = 4$, giving $\\binom{12 - 1}{4 - 1} = C(11, 3)$."
+    },
+    {
+      "id": "u4-q07",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 7,
+      "prompt": "The number of ways to distribute 15 identical balls into 5 distinct boxes is",
+      "options": [
+        "$C(19, 15)$",
+        "$C(20, 15)$",
+        "$C(15, 5)$",
+        "$5^{15}$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\binom{n + r - 1}{r - 1} = \\binom{n + r - 1}{n}$",
+      "concept": "Non-negative Integer Solutions",
+      "explanation": "With $n = 15$ balls and $r = 5$ boxes, the count is $\\binom{15 + 5 - 1}{5 - 1} = \\binom{19}{4} = C(19, 15)$."
+    },
+    {
+      "id": "u4-q08",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 8,
+      "prompt": "The number of integers between 1 and 100 divisible by at least one of 2 or 5 is",
+      "options": [
+        "$60$",
+        "$55$",
+        "$65$",
+        "$70$"
+      ],
+      "correctIndex": 0,
+      "formula": "$|A \\cup B| = |A| + |B| - |A \\cap B|$",
+      "concept": "Inclusion-Exclusion Principle",
+      "explanation": "Count divisible by 2: $\\lfloor 100/2 \\rfloor = 50$. Divisible by 5: $\\lfloor 100/5 \\rfloor = 20$. Divisible by both (10): $\\lfloor 100/10 \\rfloor = 10$. Total $= 50 + 20 - 10 = 60$."
+    },
+    {
+      "id": "u4-q09",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 9,
+      "prompt": "If $A$ and $B$ are two sets, then $|A \\cup B| =$",
+      "options": [
+        "$|A| - |B| - |A \\cap B|$",
+        "$|A| + |B| - |A \\cap B|$",
+        "$|A| - |B| + |A \\cap B|$",
+        "$|A| + |B| + |A \\cap B|$"
+      ],
+      "correctIndex": 1,
+      "formula": "$|A \\cup B| = |A| + |B| - |A \\cap B|$",
+      "concept": "Inclusion-Exclusion (2 Sets)",
+      "explanation": "Adding $|A|$ and $|B|$ counts elements in $A \\cap B$ twice, so we subtract $|A \\cap B|$ once."
+    },
+    {
+      "id": "u4-q10",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 10,
+      "prompt": "If $A, B$ and $C$ are three sets, then $|A \\cup B \\cup C| =$",
+      "options": [
+        "$|A| + |B| + |C| - |A \\cap B| + |B \\cap C| - |C \\cap A| + |A \\cap B \\cap C|$",
+        "$|A| + |B| + |C| - |A \\cap B| - |B \\cap C| - |C \\cap A| + |A \\cap B \\cap C|$",
+        "$|A| + |B| + |C| - |A \\cap B| - |B \\cap C| - |C \\cap A| - |A \\cap B \\cap C|$",
+        "$|A| - |B| - |C| - |A \\cap B| - |B \\cap C| - |C \\cap A| + |A \\cap B \\cap C|$"
+      ],
+      "correctIndex": 1,
+      "formula": "$|A \\cup B \\cup C| = \\sum |A| - \\sum |A \\cap B| + |A \\cap B \\cap C|$",
+      "concept": "Inclusion-Exclusion (3 Sets)",
+      "explanation": "Sum the individual set sizes, subtract all three pairwise intersections, and add back the triple intersection $|A \\cap B \\cap C|$."
+    },
+    {
+      "id": "u4-q11",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 11,
+      "prompt": "The number of non-negative integer solutions of $x + y + z = 6$ is",
+      "options": [
+        "$21$",
+        "$28$",
+        "$27$",
+        "$36$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\binom{n + r - 1}{r - 1} = \\binom{6 + 3 - 1}{3 - 1}$",
+      "concept": "Stars and Bars",
+      "explanation": "With $n = 6$ and $r = 3$, the number of non-negative integer solutions is $\\binom{8}{2} = \\frac{8 \\times 7}{2} = 28$."
+    },
+    {
+      "id": "u4-q12",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 12,
+      "prompt": "The number of ways to distribute 5 distinct books among 3 students is",
+      "options": [
+        "$3^5$",
+        "$5^3$",
+        "$5!$",
+        "$3!$"
+      ],
+      "correctIndex": 0,
+      "formula": "$r^n$ (distributing $n$ distinct objects into $r$ distinct boxes)",
+      "concept": "Distributing Distinct Objects",
+      "explanation": "Each of the 5 distinct books can independently be given to any of the 3 students, yielding $3 \\times 3 \\times 3 \\times 3 \\times 3 = 3^5$ ways."
+    },
+    {
+      "id": "u4-q13",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 13,
+      "prompt": "The number of ways to distribute 4 distinct gifts among 2 children is",
+      "options": [
+        "$8$",
+        "$32$",
+        "$24$",
+        "$16$"
+      ],
+      "correctIndex": 3,
+      "formula": "$r^n = 2^4$",
+      "concept": "Distributing Distinct Objects",
+      "explanation": "Each of the 4 distinct gifts has 2 possible recipients, giving $2^4 = 16$ ways."
+    },
+    {
+      "id": "u4-q14",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 14,
+      "prompt": "A derangement is a permutation in which",
+      "options": [
+        "All objects remain in their original positions",
+        "Exactly one object remains in its original position",
+        "No object remains in its original position",
+        "Objects are arranged in ascending order"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\sigma(i) \\neq i \\;\\forall i \\in \\{1, \\dots, n\\}$",
+      "concept": "Derangement",
+      "explanation": "A derangement is a permutation with no fixed points—that is, no element appears in its original position."
+    },
+    {
+      "id": "u4-q15",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 15,
+      "prompt": "The number of derangements of three objects is",
+      "options": [
+        "$0$",
+        "$2$",
+        "$1$",
+        "$3$"
+      ],
+      "correctIndex": 1,
+      "formula": "$D_n = n! \\sum_{k=0}^n \\frac{(-1)^k}{k!}$",
+      "concept": "Derangement Count $D_3$",
+      "explanation": "$D_3 = 3!\\left(1 - 1 + \\frac{1}{2!} - \\frac{1}{3!}\\right) = 6\\left(\\frac{1}{2} - \\frac{1}{6}\\right) = 2$."
+    },
+    {
+      "id": "u4-q16",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 16,
+      "prompt": "The number of derangements of four objects is",
+      "options": [
+        "$6$",
+        "$9$",
+        "$12$",
+        "$3$"
+      ],
+      "correctIndex": 1,
+      "formula": "$D_4 = 4!\\left(1 - 1 + \\frac{1}{2} - \\frac{1}{6} + \\frac{1}{24}\\right)$",
+      "concept": "Derangement Count $D_4$",
+      "explanation": "$D_4 = 24\\left(\\frac{1}{2} - \\frac{1}{6} + \\frac{1}{24}\\right) = 12 - 4 + 1 = 9$."
+    },
+    {
+      "id": "u4-q17",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 17,
+      "prompt": "The number of ways in a single competition, 4 boys and 4 girls can form 4 singing couples so that no girl sings with her respective boy is ______",
+      "options": [
+        "$6$",
+        "$9$",
+        "$12$",
+        "$24$"
+      ],
+      "correctIndex": 1,
+      "formula": "$D_4 = 9$",
+      "concept": "Applied Derangement",
+      "explanation": "Pairing 4 girls with 4 boys such that no girl is paired with her own partner is directly the derangement count $D_4 = 9$."
+    },
+    {
+      "id": "u4-q18",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 18,
+      "prompt": "The rook polynomial of a $1 \\times 1$ board is",
+      "options": [
+        "$x$",
+        "$1 + x$",
+        "$1 - x$",
+        "$x^2 + 1$"
+      ],
+      "correctIndex": 1,
+      "formula": "$R(B, x) = \\sum_{k \\ge 0} r_k(B) x^k$",
+      "concept": "Rook Polynomial",
+      "explanation": "On a $1 \\times 1$ board, there is $r_0 = 1$ way to place 0 rooks and $r_1 = 1$ way to place 1 rook, so $R(B, x) = 1 + x$."
+    },
+    {
+      "id": "u4-q19",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 19,
+      "prompt": "For a complete $3 \\times 3$ board, the number of ways of placing one rook is",
+      "options": [
+        "$3$",
+        "$9$",
+        "$12$",
+        "$18$"
+      ],
+      "correctIndex": 1,
+      "formula": "$r_1(m \\times n) = m \\times n$",
+      "concept": "Rook Placement",
+      "explanation": "A single rook can be placed on any square of the $3 \\times 3$ board, giving $3 \\times 3 = 9$ ways."
+    },
+    {
+      "id": "u4-q20",
+      "unit": 4,
+      "unitTitle": "Combinatorics",
+      "number": 20,
+      "prompt": "Two rooks are non-attacking if they are placed in",
+      "options": [
+        "The same row only",
+        "The same column only",
+        "Different rows and different columns",
+        "Adjacent rows and columns"
+      ],
+      "correctIndex": 2,
+      "formula": "Non-attacking: $r_1 \\neq r_2 \\text{ and } c_1 \\neq c_2$",
+      "concept": "Non-Attacking Rooks",
+      "explanation": "In chess, a rook attacks along its entire row and column. Thus two rooks are non-attacking if and only if they occupy different rows and different columns."
+    },
+    {
+      "id": "u5-q01",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 1,
+      "prompt": "The ordinary generating function of the sequence $1, 1, 1, 1, \\dots$ is",
+      "options": [
+        "$\\dfrac{x}{1-x}$",
+        "$\\dfrac{1}{1-x}$",
+        "$\\dfrac{1}{(1-x)^2}$",
+        "$e^x$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\sum_{n=0}^{\\infty} x^n = \\frac{1}{1 - x}$",
+      "concept": "Ordinary Generating Function (OGF)",
+      "explanation": "The geometric series $1 + x + x^2 + x^3 + \\cdots$ sums to $\\frac{1}{1-x}$ for $|x| < 1$, which is the OGF of $1, 1, 1, \\dots$",
+      "extractionFlag": "Cleaned missing fraction bars from source text (`11-x` -> `1/(1-x)`)."
+    },
+    {
+      "id": "u5-q02",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 2,
+      "prompt": "The coefficient of $x^5$ in $\\dfrac{1}{1 - 2x}$ is",
+      "options": [
+        "$16$",
+        "$25$",
+        "$32$",
+        "$64$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\frac{1}{1 - ax} = \\sum_{n=0}^{\\infty} a^n x^n$",
+      "concept": "Extracting Coefficients from OGF",
+      "explanation": "Expanding $\\frac{1}{1 - 2x} = 1 + 2x + 4x^2 + \\cdots + 2^n x^n + \\cdots$, the coefficient of $x^5$ is $2^5 = 32$."
+    },
+    {
+      "id": "u5-q03",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 3,
+      "prompt": "The ordinary generating function of the sequence $0, 1, 2, 3, \\dots$ is",
+      "options": [
+        "$\\dfrac{x}{(1-x)^2}$",
+        "$\\dfrac{1}{1-x}$",
+        "$\\dfrac{x}{1-x}$",
+        "$\\dfrac{1}{(1-x)^2}$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\sum_{n=0}^{\\infty} n x^n = \\frac{x}{(1-x)^2}$",
+      "concept": "Differentiating Generating Functions",
+      "explanation": "Starting from $\\frac{1}{1-x} = \\sum x^n$, differentiating gives $\\frac{1}{(1-x)^2} = \\sum_{n=1}^\\infty n x^{n-1}$. Multiplying by $x$ yields $\\frac{x}{(1-x)^2} = 0 + 1x + 2x^2 + 3x^3 + \\cdots$",
+      "extractionFlag": "Cleaned missing fraction bars from source text (`x1-x2` -> `x/(1-x)^2`)."
+    },
+    {
+      "id": "u5-q04",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 4,
+      "prompt": "The coefficient of $x^4$ in $(1 + x + x^2 + \\cdots)^2$ is",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$8$"
+      ],
+      "correctIndex": 1,
+      "formula": "$(1 - x)^{-2} = \\sum_{n=0}^{\\infty} (n + 1) x^n$",
+      "concept": "Negative Binomial Expansion",
+      "explanation": "Since $(1 + x + x^2 + \\cdots)^2 = \\frac{1}{(1-x)^2} = 1 + 2x + 3x^2 + 4x^3 + 5x^4 + \\cdots$, the coefficient of $x^4$ is $4 + 1 = 5$."
+    },
+    {
+      "id": "u5-q05",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 5,
+      "prompt": "The ordinary generating function of the sequence $3^n$ is",
+      "options": [
+        "$\\dfrac{1}{1 - 3x}$",
+        "$\\dfrac{1}{1 - x^3}$",
+        "$\\dfrac{x}{1 - 3x}$",
+        "$e^{3x}$"
+      ],
+      "correctIndex": 0,
+      "formula": "$\\sum_{n=0}^{\\infty} 3^n x^n = \\frac{1}{1 - 3x}$",
+      "concept": "Geometric Sequence OGF",
+      "explanation": "Substituting $3x$ into $\\frac{1}{1-u} = \\sum u^n$ gives $\\frac{1}{1 - 3x} = \\sum_{n=0}^{\\infty} 3^n x^n$."
+    },
+    {
+      "id": "u5-q06",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 6,
+      "prompt": "The sequence generated by $\\dfrac{x^2}{1 - x}$ begins with",
+      "options": [
+        "$1, 1, 1, 1, \\dots$",
+        "$0, 0, 1, 1, \\dots$",
+        "$1, 1, 0, 0, \\dots$",
+        "$1, 0, 1, 0, \\dots$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\frac{x^2}{1-x} = x^2 + x^3 + x^4 + \\cdots$",
+      "concept": "Shifted Generating Function",
+      "explanation": "Multiplying $\\frac{1}{1-x} = 1 + x + x^2 + \\cdots$ by $x^2$ shifts the sequence right by 2 places: $0 + 0x + 1x^2 + 1x^3 + \\cdots$, so the sequence starts $0, 0, 1, 1, \\dots$"
+    },
+    {
+      "id": "u5-q07",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 7,
+      "prompt": "The sequence generated by $\\dfrac{x}{1 + x}$ begins with",
+      "options": [
+        "$1, -1, 1, -1, \\dots$",
+        "$1, 0, -1, 1, -1, \\dots$",
+        "$0, 1, -1, 1, -1, \\dots$",
+        "$1, 0, 1, 0, -1, \\dots$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\frac{x}{1+x} = x(1 - x + x^2 - x^3 + \\cdots)$",
+      "concept": "Alternating OGF",
+      "explanation": "Expanding $\\frac{1}{1+x} = 1 - x + x^2 - x^3 + \\cdots$ and multiplying by $x$ gives $0 + x - x^2 + x^3 - x^4 + \\cdots$, i.e., $0, 1, -1, 1, -1, \\dots$"
+    },
+    {
+      "id": "u5-q08",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 8,
+      "prompt": "The coefficient of $x^5$ in $\\dfrac{x^2}{1 - x}$ is",
+      "options": [
+        "$0$",
+        "$2$",
+        "$1$",
+        "$5$"
+      ],
+      "correctIndex": 2,
+      "formula": "$[x^5] x^2 (1-x)^{-1} = [x^3] (1-x)^{-1} = 1$",
+      "concept": "Coefficient Extraction",
+      "explanation": "Since $\\frac{x^2}{1-x} = x^2 + x^3 + x^4 + x^5 + \\cdots$, the coefficient of $x^5$ is $1$."
+    },
+    {
+      "id": "u5-q09",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 9,
+      "prompt": "The number of non-negative integer solutions of $x + y = 7$ is",
+      "options": [
+        "$7$",
+        "$8$",
+        "$9$",
+        "$10$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\binom{n + r - 1}{r - 1} = \\binom{7 + 2 - 1}{2 - 1}$",
+      "concept": "Non-negative Integer Solutions",
+      "explanation": "With $n = 7$ and $r = 2$, the number of solutions is $\\binom{8}{1} = 8$ (specifically $x \\in \\{0, 1, \\dots, 7\\}$)."
+    },
+    {
+      "id": "u5-q10",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 10,
+      "prompt": "The number of non-negative integer solutions of $x + y + z = 5$ is",
+      "options": [
+        "$15$",
+        "$18$",
+        "$21$",
+        "$24$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\binom{5 + 3 - 1}{3 - 1} = \\binom{7}{2}$",
+      "concept": "Non-negative Integer Solutions",
+      "explanation": "For $n = 5$ and $r = 3$, the number of non-negative integer solutions is $\\binom{7}{2} = \\frac{7 \\times 6}{2} = 21$."
+    },
+    {
+      "id": "u5-q11",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 11,
+      "prompt": "The number of non-negative integer solutions of $x_1 + x_2 + x_3 + x_4 = 6$ is",
+      "options": [
+        "$56$",
+        "$72$",
+        "$84$",
+        "$90$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\binom{6 + 4 - 1}{4 - 1} = \\binom{9}{3}$",
+      "concept": "Non-negative Integer Solutions",
+      "explanation": "With $n = 6$ and $r = 4$, the count is $\\binom{9}{3} = \\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 84$."
+    },
+    {
+      "id": "u5-q12",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 12,
+      "prompt": "The number of non-negative integer solutions of $x + y + z = 10$ is",
+      "options": [
+        "$45$",
+        "$55$",
+        "$66$",
+        "$78$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\binom{10 + 3 - 1}{3 - 1} = \\binom{12}{2}$",
+      "concept": "Non-negative Integer Solutions",
+      "explanation": "With $n = 10$ and $r = 3$, the count is $\\binom{12}{2} = \\frac{12 \\times 11}{2} = 66$."
+    },
+    {
+      "id": "u5-q13",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 13,
+      "prompt": "The exponential generating function of the sequence $1, 1, 1, \\dots$ is",
+      "options": [
+        "$\\dfrac{1}{1 - x}$",
+        "$\\dfrac{x}{1 - x}$",
+        "$e^x$",
+        "$x e^x$"
+      ],
+      "correctIndex": 2,
+      "formula": "$\\sum_{n=0}^{\\infty} 1 \\cdot \\frac{x^n}{n!} = e^x$",
+      "concept": "Exponential Generating Function (EGF)",
+      "explanation": "The Maclaurin series of $e^x$ is $\\sum_{n=0}^{\\infty} \\frac{x^n}{n!}$, so $e^x$ is the EGF of the constant sequence $1, 1, 1, \\dots$"
+    },
+    {
+      "id": "u5-q14",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 14,
+      "prompt": "The exponential generating function of the sequence $a_n = n$ is",
+      "options": [
+        "$e^x$",
+        "$x e^x$",
+        "$x^2 e^x$",
+        "$\\dfrac{x}{1-x}$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\sum_{n=0}^{\\infty} n \\frac{x^n}{n!} = x e^x$",
+      "concept": "EGF of $a_n = n$",
+      "explanation": "$\\sum_{n=1}^{\\infty} n \\frac{x^n}{n!} = \\sum_{n=1}^{\\infty} \\frac{x^n}{(n-1)!} = x \\sum_{k=0}^{\\infty} \\frac{x^k}{k!} = x e^x$."
+    },
+    {
+      "id": "u5-q15",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 15,
+      "prompt": "The exponential generating function of the sequence $2^n$ is",
+      "options": [
+        "$2e^x$",
+        "$x e^{2x}$",
+        "$\\dfrac{1}{1 - 2x}$",
+        "$e^{2x}$"
+      ],
+      "correctIndex": 3,
+      "formula": "$\\sum_{n=0}^{\\infty} 2^n \\frac{x^n}{n!} = e^{2x}$",
+      "concept": "EGF of $a^n$",
+      "explanation": "Replacing $x$ with $2x$ in $e^x = \\sum \\frac{x^n}{n!}$ yields $e^{2x} = \\sum_{n=0}^{\\infty} 2^n \\frac{x^n}{n!}$."
+    },
+    {
+      "id": "u5-q16",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 16,
+      "prompt": "The coefficient of $\\dfrac{x^4}{4!}$ in $e^{3x}$ is",
+      "options": [
+        "$27$",
+        "$64$",
+        "$81$",
+        "$243$"
+      ],
+      "correctIndex": 2,
+      "formula": "$e^{3x} = \\sum_{n=0}^{\\infty} 3^n \\frac{x^n}{n!}$",
+      "concept": "EGF Coefficient Extraction",
+      "explanation": "The coefficient of $\\frac{x^n}{n!}$ in $e^{3x}$ is $3^n$. For $n = 4$, this is $3^4 = 81$."
+    },
+    {
+      "id": "u5-q17",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 17,
+      "prompt": "The exponential generating function of the sequence $n!$ is",
+      "options": [
+        "$e^x$",
+        "$\\dfrac{1}{1 - x}$",
+        "$x e^x$",
+        "$e^{nx}$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\sum_{n=0}^{\\infty} n! \\frac{x^n}{n!} = \\sum_{n=0}^{\\infty} x^n = \\frac{1}{1 - x}$",
+      "concept": "EGF of $n!$",
+      "explanation": "The $n!$ factors cancel in $\\sum_{n=0}^{\\infty} n! \\frac{x^n}{n!} = \\sum_{n=0}^{\\infty} x^n$, which equals $\\frac{1}{1 - x}$."
+    },
+    {
+      "id": "u5-q18",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 18,
+      "prompt": "The exponential generating function of the sequence $1, 2, 2^2, 2^3, \\dots$ is",
+      "options": [
+        "$e^x$",
+        "$e^{2x}$",
+        "$e^{-x}$",
+        "$e^{-2x}$"
+      ],
+      "correctIndex": 1,
+      "formula": "$\\sum_{n=0}^{\\infty} 2^n \\frac{x^n}{n!} = e^{2x}$",
+      "concept": "EGF of $2^n$",
+      "explanation": "The sequence $1, 2, 2^2, 2^3, \\dots$ has general term $a_n = 2^n$, whose exponential generating function is $e^{2x}$."
+    },
+    {
+      "id": "u5-q19",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 19,
+      "prompt": "If $a_n = a_{n-1} + 3$, $a_0 = 2$, then $a_5$ equals",
+      "options": [
+        "$15$",
+        "$16$",
+        "$17$",
+        "$18$"
+      ],
+      "correctIndex": 2,
+      "formula": "$a_n = a_0 + 3n$",
+      "concept": "Linear Recurrence Relation",
+      "explanation": "Unrolling the recurrence: $a_1 = 5, a_2 = 8, a_3 = 11, a_4 = 14, a_5 = 17$ (or $a_5 = 2 + 3 \\times 5 = 17$)."
+    },
+    {
+      "id": "u5-q20",
+      "unit": 5,
+      "unitTitle": "Generating Functions and Recurrence Relations",
+      "number": 20,
+      "prompt": "If $a_n = 2 a_{n-1}$, $a_0 = 1$, then $a_4$ equals",
+      "options": [
+        "$8$",
+        "$12$",
+        "$16$",
+        "$32$"
+      ],
+      "correctIndex": 2,
+      "formula": "$a_n = 2^n a_0$",
+      "concept": "Geometric Recurrence Relation",
+      "explanation": "Each step doubles the previous term: $a_1 = 2, a_2 = 4, a_3 = 8, a_4 = 16$ (or $2^4 \\cdot 1 = 16$)."
+    }
+  ]
+}
